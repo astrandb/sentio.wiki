@@ -13,7 +13,7 @@ sentio:
   baudrate: 57600
 ```
 
-## Example - Full
+## Example - full
 ```yaml
 sentio:
   filename: /dev/ttyUSB0
