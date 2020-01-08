@@ -6,9 +6,17 @@
 | baudrate           | baudrate for the serial port                         | 57600         |
 | name               | base name for entities                               | sentio        |
 
-## Example
+## Example - minimal
 ```yaml
 sentio:
   filename: /dev/ttyUSB0
   baudrate: 57600
+```
+
+## Example - Full
+```yaml
+sentio:
+  filename: /dev/ttyUSB0
+  baudrate: 57600
+  name: Sauna
 ```
