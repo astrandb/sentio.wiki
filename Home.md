@@ -10,7 +10,6 @@
 ```yaml
 sentio:
   filename: /dev/ttyUSB0
-  baudrate: 57600
 ```
 
 ## Example - full
